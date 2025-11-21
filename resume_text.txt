@@ -1,0 +1,86 @@
+EDUCATION
+B.TechComputerScienceandEngineering
+SRMInstituteofScience&Technology,DelhiNCR
+09/2021 - 06/2025 8.26 CGPA
+SeniorSecondarySchool
+LittleFlowerPublicSeniorSecondarySchool,
+Delhi
+04/2020 - 04/2021 69%
+Secondary School
+SecondarySchoolLittleFlowerInternational
+School,Delhi
+04/2018 - 04/2019 80%
+CERTIFICATES
+WhatisDataScience?(08/2023-09/2023)
+Earned a Coursera certificate in data science, acquiring expertise in data
+wrangling, analysis, visualization, and machine learning techniques. (Source)
+Introductionto Cybersecurity (08/2023- 09/2023)
+Earned an Introduction to Cybersecurity certificate from Cisco, learned about
+cyber threats, vulnerabilities, and basic protection practices. (Source)
+ToolsforDataScience(10/2023-11/2023)
+Earned a Coursera certificate, gaining foundational knowledge and skills in data
+science tools such as SQL, Python, and Jupyter Notebook. (Source)
+Junos,Associate(JNCIAJunos)(10/2023-11/2023)
+Earned JNCIA-Junos certification through a virtual Juniper networking
+internship, gained knowledge of networking and the Junos operating system
+used in Juniper Networks devices.(Source)
+MigratingfromtheCiscoCCNAtotheJNCIAJunos
+(10/2023-11/2023)
+Received Juniper networks certified asociateJunos certification from Juniper
+networks after completing a migration course from Cisco certified network
+associate. (Source)
+GoogleCloudComputingFoundations
+Earned a cloud computing fundamentals certificate from National Programme
+on Technology Enhanced Learning (NPTEL) in October 2023, covering IaaS,
+PaaS,SaaS,and GoogleCloudPlatform(GCP)services likeComputeEngineand
+Cloud Storage.(Source)
+LANGUAGES
+TECHNICAL SKILLS
+Programming Languages
+C,C++,Python,SQL
+Web Development
+HTML,CSS,Javascript,React.js
+Microsoft Office
+MSWord,MSPowerpoint,MSExcel
+Editing
+DaVinciResolve,Blender
+INTERNSHIPS
+Salesforce Developer Virtual Internship
+SmartInternz(IT/Computers-Software)
+11/2023 - 01/2024
+Achievements/Tasks
+Completeda 3-monthSalesforce Developer virtualinternship,
+gaininghands-onexperienceinappdevelopmentandApextriggers
+ontheSalesforce platform.(Source)
+Networking Virtual Internship
+JuniperNetworks(IT/Computers-Hardware)
+09/2023 - 11/2023
+Achievements/Tasks
+TheprogrambyEduSkillsAICTEandJuniperprovidedatwo-month
+virtualinternshipfocusedon networking,covering networking
+devices,software, andcybersecurity.(Source)
+PROJECTS (B.TECH FINALYEAR)
+Computerizedrecyclingsystemforwastemanagement
+(07/2024- Present)
+Airbnb website clone (Source) (07/2024 - 08/2024)
+SOFTSKILLS
+English
+Full Professional Proficiency
+Japanese
+Limited Working Proficiency
+Hindi
+Native or Bilingual Proficiency
+Hardworking,dedicatedandself-motivated
+INTEREST
+Activelystaysupdatedonevolvingtechnologiesand
+advancementsinmobiledevices,PCs,and laptops
+Criticalthinking Adaptability in problem solving
+Ujjwal Tyagi
+B.Tech.-ComputerScience&Engineering
+Currently pursuing a B.Tech in Computer Science and Engineering with a strong focus on web development, data science, and cybersecurity. Proficient
+in C and C++, and equipped with the technical and analytical skills to excel in dynamic, fast paced environments. Highly motivated to apply knowledge,
+contribute meaningfully to innovative projects, and continuously enhance expertise in emerging technologies
+ujjwal007ty@gmail.com +91-9315117229
+Delhi,India linkedin.com/in/ujjwal-tyagi-7ab9421b7
+github.com/Ujjwaloo1
+Ihereby declarethatthedetailsfurnishedabove are trueand correct.
